@@ -25,15 +25,15 @@
       "schedule_display": "0 * * * *",
       "repeat": {
         "times": null,
-        "completed": 1265
+        "completed": 1266
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-23T14:55:59.605353+07:00",
-      "next_run_at": "2026-12-02T20:00:00+07:00",
-      "last_run_at": "2026-12-02T18:00:19.075475+07:00",
+      "next_run_at": "2026-12-02T21:00:00+07:00",
+      "last_run_at": "2026-12-02T19:00:21.686667+07:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -51,14 +51,14 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-02T19:00:00+07:00",
-        "dispatched_at": "2026-12-02T19:00:04.002966+07:00",
+        "scheduled_at": "2026-12-02T20:00:00+07:00",
+        "dispatched_at": "2026-12-02T20:00:04.036955+07:00",
         "lateness_seconds": 4.0,
         "kind": "on_time"
       },
       "fire_claim": {
-        "at": "2026-12-02T19:00:04.075887+07:00",
-        "by": "540ed728c914:35749:990913fe81544b428888175e37a429b7"
+        "at": "2026-12-02T20:00:04.211383+07:00",
+        "by": "540ed728c914:35749:46611205b3e645c5813ec31146da3444"
       }
     },
     {
@@ -332,7 +332,7 @@
       "schedule_display": "0 19 * * *",
       "repeat": {
         "times": null,
-        "completed": 55
+        "completed": 56
       },
       "enabled": true,
       "state": "scheduled",
@@ -340,10 +340,10 @@
       "paused_reason": null,
       "created_at": "2026-09-23T22:49:08.640396+07:00",
       "next_run_at": "2026-12-03T19:00:00+07:00",
-      "last_run_at": "2026-12-01T19:01:08.928400+07:00",
-      "last_status": "delivery_failed",
+      "last_run_at": "2026-12-02T19:01:37.843991+07:00",
+      "last_status": "ok",
       "last_error": null,
-      "last_delivery_error": "live adapter send failed: {\"error\":\"Not connected to WhatsApp\"}; live adapter delivery to whatsapp:120363411899201343@g.us failed: {\"error\":\"Not connected to WhatsApp\"}; delivery error: WhatsApp bridge error (503): {\"error\":\"Not connected to WhatsApp\"} (target whatsapp:120363411899201343@g.us)",
+      "last_delivery_error": null,
       "last_delivery_unverified": null,
       "failure_streak": 0,
       "deliver": "whatsapp:120363411899201343@g.us",
@@ -364,10 +364,7 @@
         "lateness_seconds": 4.0,
         "kind": "on_time"
       },
-      "fire_claim": {
-        "at": "2026-12-02T19:00:04.127895+07:00",
-        "by": "540ed728c914:35749:950db93258ff4c3eaf0be679f8c161de"
-      }
+      "fire_claim": null
     },
     {
       "id": "d7314fe91853",
@@ -862,5 +859,5 @@
       "workdir": null
     }
   ],
-  "updated_at": "2026-12-02T19:00:04.129008+07:00"
+  "updated_at": "2026-12-02T20:00:04.218468+07:00"
 }
