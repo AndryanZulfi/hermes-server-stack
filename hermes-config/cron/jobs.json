@@ -25,15 +25,15 @@
       "schedule_display": "0 * * * *",
       "repeat": {
         "times": null,
-        "completed": 1253
+        "completed": 1254
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-23T14:55:59.605353+07:00",
-      "next_run_at": "2026-12-02T08:00:00+07:00",
-      "last_run_at": "2026-12-02T06:00:17.684989+07:00",
+      "next_run_at": "2026-12-02T09:00:00+07:00",
+      "last_run_at": "2026-12-02T07:00:17.871312+07:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -51,14 +51,14 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-02T07:00:00+07:00",
-        "dispatched_at": "2026-12-02T07:00:04.047933+07:00",
+        "scheduled_at": "2026-12-02T08:00:00+07:00",
+        "dispatched_at": "2026-12-02T08:00:04.040709+07:00",
         "lateness_seconds": 4.0,
         "kind": "on_time"
       },
       "fire_claim": {
-        "at": "2026-12-02T07:00:04.275500+07:00",
-        "by": "540ed728c914:35749:0fa1b41e07a84ccba5de3e23aab76509"
+        "at": "2026-12-02T08:00:04.193626+07:00",
+        "by": "540ed728c914:35749:a35d4955f7934e539a2d94dd7c43626f"
       }
     },
     {
@@ -447,18 +447,18 @@
       "schedule_display": "30 7 * * *",
       "repeat": {
         "times": null,
-        "completed": 27
+        "completed": 28
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-04T16:12:42.717179+07:00",
-      "next_run_at": "2026-12-02T07:30:00+07:00",
-      "last_run_at": "2026-12-01T07:30:05.147360+07:00",
-      "last_status": "delivery_failed",
+      "next_run_at": "2026-12-03T07:30:00+07:00",
+      "last_run_at": "2026-12-02T07:30:05.156876+07:00",
+      "last_status": "ok",
       "last_error": null,
-      "last_delivery_error": "live adapter send failed: {\"error\":\"Not connected to WhatsApp\"}; live adapter delivery to whatsapp:120363427693771326@g.us failed: {\"error\":\"Not connected to WhatsApp\"}; delivery error: WhatsApp bridge error (503): {\"error\":\"Not connected to WhatsApp\"} (target whatsapp:120363427693771326@g.us)",
+      "last_delivery_error": null,
       "last_delivery_unverified": null,
       "failure_streak": 0,
       "deliver": "whatsapp:120363427693771326@g.us",
@@ -473,8 +473,8 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-01T07:30:00+07:00",
-        "dispatched_at": "2026-12-01T07:30:04.045444+07:00",
+        "scheduled_at": "2026-12-02T07:30:00+07:00",
+        "dispatched_at": "2026-12-02T07:30:04.004004+07:00",
         "lateness_seconds": 4.0,
         "kind": "on_time"
       },
@@ -678,7 +678,7 @@
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-08T16:13:27.820937+07:00",
-      "next_run_at": "2026-12-02T08:00:00+07:00",
+      "next_run_at": "2026-12-03T08:00:00+07:00",
       "last_run_at": "2026-12-01T08:00:33.621795+07:00",
       "last_status": "delivery_failed",
       "last_error": null,
@@ -697,12 +697,15 @@
       "enabled_toolsets": null,
       "workdir": "/opt/data/profiles/english-class",
       "last_dispatch": {
-        "scheduled_at": "2026-12-01T08:00:00+07:00",
-        "dispatched_at": "2026-12-01T08:00:04.055001+07:00",
-        "lateness_seconds": 4.1,
+        "scheduled_at": "2026-12-02T08:00:00+07:00",
+        "dispatched_at": "2026-12-02T08:00:04.040709+07:00",
+        "lateness_seconds": 4.0,
         "kind": "on_time"
       },
-      "fire_claim": null
+      "fire_claim": {
+        "at": "2026-12-02T08:00:04.291264+07:00",
+        "by": "540ed728c914:35749:6ea1818ab294433eb780c63541f4ef29"
+      }
     },
     {
       "id": "29a0a5ade32b",
@@ -859,5 +862,5 @@
       "workdir": null
     }
   ],
-  "updated_at": "2026-12-02T07:00:04.281338+07:00"
+  "updated_at": "2026-12-02T08:00:04.293700+07:00"
 }
