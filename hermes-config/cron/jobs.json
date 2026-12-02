@@ -25,15 +25,15 @@
       "schedule_display": "0 * * * *",
       "repeat": {
         "times": null,
-        "completed": 1258
+        "completed": 1259
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-23T14:55:59.605353+07:00",
-      "next_run_at": "2026-12-02T13:00:00+07:00",
-      "last_run_at": "2026-12-02T11:00:19.609856+07:00",
+      "next_run_at": "2026-12-02T14:00:00+07:00",
+      "last_run_at": "2026-12-02T12:00:19.161981+07:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -51,14 +51,14 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-02T12:00:00+07:00",
-        "dispatched_at": "2026-12-02T12:00:04.018786+07:00",
+        "scheduled_at": "2026-12-02T13:00:00+07:00",
+        "dispatched_at": "2026-12-02T13:00:04.006353+07:00",
         "lateness_seconds": 4.0,
         "kind": "on_time"
       },
       "fire_claim": {
-        "at": "2026-12-02T12:00:04.078301+07:00",
-        "by": "540ed728c914:35749:f6851515dd794bdb90f9c891cf1dc3b3"
+        "at": "2026-12-02T13:00:04.103554+07:00",
+        "by": "540ed728c914:35749:5b921afb70fc4f519f9cad72622e7587"
       }
     },
     {
@@ -271,7 +271,7 @@
       "schedule_display": "0 12 * * *",
       "repeat": {
         "times": null,
-        "completed": 54
+        "completed": 55
       },
       "enabled": true,
       "state": "scheduled",
@@ -279,10 +279,10 @@
       "paused_reason": null,
       "created_at": "2026-09-23T22:49:01.571677+07:00",
       "next_run_at": "2026-12-03T12:00:00+07:00",
-      "last_run_at": "2026-12-01T12:00:31.030833+07:00",
-      "last_status": "delivery_failed",
+      "last_run_at": "2026-12-02T12:15:53.595986+07:00",
+      "last_status": "ok",
       "last_error": null,
-      "last_delivery_error": "live adapter send failed: {\"error\":\"Not connected to WhatsApp\"}; live adapter delivery to whatsapp:120363411899201343@g.us failed: {\"error\":\"Not connected to WhatsApp\"}; delivery error: WhatsApp bridge error (503): {\"error\":\"Not connected to WhatsApp\"} (target whatsapp:120363411899201343@g.us)",
+      "last_delivery_error": null,
       "last_delivery_unverified": null,
       "failure_streak": 0,
       "deliver": "whatsapp:120363411899201343@g.us",
@@ -303,10 +303,7 @@
         "lateness_seconds": 4.0,
         "kind": "on_time"
       },
-      "fire_claim": {
-        "at": "2026-12-02T12:00:04.113531+07:00",
-        "by": "540ed728c914:35749:31c22218659c49d9880707112abd7970"
-      }
+      "fire_claim": null
     },
     {
       "id": "6705d52c8d70",
@@ -506,18 +503,18 @@
       "schedule_display": "50 12 * * *",
       "repeat": {
         "times": null,
-        "completed": 27
+        "completed": 28
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-04T16:12:49.389367+07:00",
-      "next_run_at": "2026-12-02T12:50:00+07:00",
-      "last_run_at": "2026-12-01T12:50:04.814273+07:00",
-      "last_status": "delivery_failed",
+      "next_run_at": "2026-12-03T12:50:00+07:00",
+      "last_run_at": "2026-12-02T12:50:05.961223+07:00",
+      "last_status": "ok",
       "last_error": null,
-      "last_delivery_error": "live adapter send failed: {\"error\":\"Not connected to WhatsApp\"}; live adapter delivery to whatsapp:120363427693771326@g.us failed: {\"error\":\"Not connected to WhatsApp\"}; delivery error: WhatsApp bridge error (503): {\"error\":\"Not connected to WhatsApp\"} (target whatsapp:120363427693771326@g.us)",
+      "last_delivery_error": null,
       "last_delivery_unverified": null,
       "failure_streak": 0,
       "deliver": "whatsapp:120363427693771326@g.us",
@@ -532,8 +529,8 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-01T12:50:00+07:00",
-        "dispatched_at": "2026-12-01T12:50:04.035179+07:00",
+        "scheduled_at": "2026-12-02T12:50:00+07:00",
+        "dispatched_at": "2026-12-02T12:50:04.033654+07:00",
         "lateness_seconds": 4.0,
         "kind": "on_time"
       },
@@ -730,7 +727,7 @@
       "schedule_display": "0 12 * * *",
       "repeat": {
         "times": null,
-        "completed": 23
+        "completed": 24
       },
       "enabled": true,
       "state": "scheduled",
@@ -738,10 +735,10 @@
       "paused_reason": null,
       "created_at": "2026-11-08T16:14:02.557890+07:00",
       "next_run_at": "2026-12-03T12:00:00+07:00",
-      "last_run_at": "2026-12-01T12:00:28.956847+07:00",
-      "last_status": "delivery_failed",
+      "last_run_at": "2026-12-02T12:00:32.638655+07:00",
+      "last_status": "ok",
       "last_error": null,
-      "last_delivery_error": "live adapter send failed: {\"error\":\"Not connected to WhatsApp\"}; live adapter delivery to whatsapp:120363413593580299@g.us failed: {\"error\":\"Not connected to WhatsApp\"}; delivery error: WhatsApp bridge error (503): {\"error\":\"Not connected to WhatsApp\"} (target whatsapp:120363413593580299@g.us)",
+      "last_delivery_error": null,
       "last_delivery_unverified": null,
       "failure_streak": 0,
       "deliver": "whatsapp:120363413593580299@g.us",
@@ -761,10 +758,7 @@
         "lateness_seconds": 4.0,
         "kind": "on_time"
       },
-      "fire_claim": {
-        "at": "2026-12-02T12:00:04.163938+07:00",
-        "by": "540ed728c914:35749:7dcc5605195e465a9f950f1680315ca8"
-      }
+      "fire_claim": null
     },
     {
       "id": "5475c7d6c905",
@@ -865,5 +859,5 @@
       "workdir": null
     }
   ],
-  "updated_at": "2026-12-02T12:00:04.165726+07:00"
+  "updated_at": "2026-12-02T13:00:04.105202+07:00"
 }
