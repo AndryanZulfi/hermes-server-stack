@@ -25,15 +25,15 @@
       "schedule_display": "0 * * * *",
       "repeat": {
         "times": null,
-        "completed": 1431
+        "completed": 1432
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-23T14:55:59.605353+07:00",
-      "next_run_at": "2026-12-09T18:00:00+07:00",
-      "last_run_at": "2026-12-09T16:01:01.581690+07:00",
+      "next_run_at": "2026-12-09T19:00:00+07:00",
+      "last_run_at": "2026-12-09T17:01:02.293142+07:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -51,14 +51,14 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-09T17:00:00+07:00",
-        "dispatched_at": "2026-12-09T17:00:45.650248+07:00",
+        "scheduled_at": "2026-12-09T18:00:00+07:00",
+        "dispatched_at": "2026-12-09T18:00:45.678348+07:00",
         "lateness_seconds": 45.7,
         "kind": "on_time"
       },
       "fire_claim": {
-        "at": "2026-12-09T17:00:45.760472+07:00",
-        "by": "540ed728c914:66879:c871ad1bf3b742eb8c18daff20e52f66"
+        "at": "2026-12-09T18:00:45.983799+07:00",
+        "by": "540ed728c914:66879:665ff232274942118d7d06215fa231d6"
       }
     },
     {
@@ -859,5 +859,5 @@
       "workdir": null
     }
   ],
-  "updated_at": "2026-12-09T17:00:45.772747+07:00"
+  "updated_at": "2026-12-09T18:00:45.989828+07:00"
 }
