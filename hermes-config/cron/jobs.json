@@ -25,15 +25,15 @@
       "schedule_display": "0 * * * *",
       "repeat": {
         "times": null,
-        "completed": 1505
+        "completed": 1506
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-23T14:55:59.605353+07:00",
-      "next_run_at": "2026-12-12T20:00:00+07:00",
-      "last_run_at": "2026-12-12T18:00:53.691656+07:00",
+      "next_run_at": "2026-12-12T21:00:00+07:00",
+      "last_run_at": "2026-12-12T19:00:49.276279+07:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -51,14 +51,14 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-12T19:00:00+07:00",
-        "dispatched_at": "2026-12-12T19:00:27.528017+07:00",
+        "scheduled_at": "2026-12-12T20:00:00+07:00",
+        "dispatched_at": "2026-12-12T20:00:27.490661+07:00",
         "lateness_seconds": 27.5,
         "kind": "on_time"
       },
       "fire_claim": {
-        "at": "2026-12-12T19:00:27.916080+07:00",
-        "by": "540ed728c914:94348:0b617098cd634b43bedf859e2e34d2ae"
+        "at": "2026-12-12T20:00:27.720681+07:00",
+        "by": "540ed728c914:94348:fb4200cacd92469a944c116b56ab0ad2"
       }
     },
     {
@@ -332,7 +332,7 @@
       "schedule_display": "0 19 * * *",
       "repeat": {
         "times": null,
-        "completed": 65
+        "completed": 66
       },
       "enabled": true,
       "state": "scheduled",
@@ -340,7 +340,7 @@
       "paused_reason": null,
       "created_at": "2026-09-23T22:49:08.640396+07:00",
       "next_run_at": "2026-12-13T19:00:00+07:00",
-      "last_run_at": "2026-12-11T19:32:05.054270+07:00",
+      "last_run_at": "2026-12-12T19:16:58.302597+07:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -364,10 +364,7 @@
         "lateness_seconds": 27.5,
         "kind": "on_time"
       },
-      "fire_claim": {
-        "at": "2026-12-12T19:00:28.188259+07:00",
-        "by": "540ed728c914:94348:9a18b48b550846c1aeedc98d0e6fb01c"
-      }
+      "fire_claim": null
     },
     {
       "id": "d7314fe91853",
@@ -862,5 +859,5 @@
       "workdir": null
     }
   ],
-  "updated_at": "2026-12-12T19:00:28.202624+07:00"
+  "updated_at": "2026-12-12T20:00:27.724940+07:00"
 }
