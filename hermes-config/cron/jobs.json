@@ -25,15 +25,15 @@
       "schedule_display": "0 * * * *",
       "repeat": {
         "times": null,
-        "completed": 1563
+        "completed": 1564
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-23T14:55:59.605353+07:00",
-      "next_run_at": "2026-12-15T06:00:00+07:00",
-      "last_run_at": "2026-12-15T04:00:48.404658+07:00",
+      "next_run_at": "2026-12-15T07:00:00+07:00",
+      "last_run_at": "2026-12-15T05:00:48.505252+07:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -51,14 +51,14 @@
       "enabled_toolsets": null,
       "workdir": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-15T05:00:00+07:00",
-        "dispatched_at": "2026-12-15T05:00:27.514646+07:00",
+        "scheduled_at": "2026-12-15T06:00:00+07:00",
+        "dispatched_at": "2026-12-15T06:00:27.471654+07:00",
         "lateness_seconds": 27.5,
         "kind": "on_time"
       },
       "fire_claim": {
-        "at": "2026-12-15T05:00:27.731891+07:00",
-        "by": "540ed728c914:94348:9adaaeea2c0845cf9d68c5e894f347e0"
+        "at": "2026-12-15T06:00:27.574040+07:00",
+        "by": "540ed728c914:94348:7140cf4c6c6349c0bea41fedfa28e1bc"
       }
     },
     {
@@ -88,15 +88,15 @@
       "schedule_display": "45 5 * * *",
       "repeat": {
         "times": null,
-        "completed": 68
+        "completed": 69
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-09-23T18:57:02.448049+07:00",
-      "next_run_at": "2026-12-15T05:45:00+07:00",
-      "last_run_at": "2026-12-14T05:45:56.063804+07:00",
+      "next_run_at": "2026-12-16T05:45:00+07:00",
+      "last_run_at": "2026-12-15T05:46:02.462199+07:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -115,8 +115,8 @@
       "workdir": null,
       "attach_to_session": true,
       "last_dispatch": {
-        "scheduled_at": "2026-12-14T05:45:00+07:00",
-        "dispatched_at": "2026-12-14T05:45:27.495905+07:00",
+        "scheduled_at": "2026-12-15T05:45:00+07:00",
+        "dispatched_at": "2026-12-15T05:45:27.494307+07:00",
         "lateness_seconds": 27.5,
         "kind": "on_time"
       },
@@ -859,5 +859,5 @@
       "workdir": null
     }
   ],
-  "updated_at": "2026-12-15T05:00:27.736166+07:00"
+  "updated_at": "2026-12-15T06:00:27.575041+07:00"
 }
